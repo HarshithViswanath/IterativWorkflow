@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Orbit — Write it once, post it right</title>
+    <meta
+      name="description"
+      content="A writer drafts, a strict reviewer critiques, and the loop repeats until your LinkedIn post is ready."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=block"
+    />
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <div class="frame">
+      <video
+        class="sky"
+        aria-hidden="true"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="auto"
+        poster="https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/0bf7409c-9fa2-4bef-a49d-34903dcc91ad.png"
+        src="https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/4b73c700-3112-4c07-bd48-0af2893dff7c.mp4"
+      ></video>
+      <div class="veil"></div>
+
+      <header class="bar">
+        <a class="brand" href="#" aria-label="Orbit — home">
+          <svg
+            viewBox="0 0 26.9 16.6"
+            fill="none"
+            overflow="visible"
+            aria-hidden="true"
+          >
+            <ellipse
+              cx="13.25"
+              cy="8.4"
+              rx="13.2"
+              ry="2.9"
+              transform="rotate(-25 13.25 8.4)"
+              stroke="currentColor"
+              stroke-width="1.25"
+            />
+            <circle cx="13.25" cy="8.4" r="8.8" fill="#000" />
+            <circle cx="13.25" cy="8.4" r="8.1" fill="currentColor" />
+            <ellipse
+              cx="13.25"
+              cy="8.4"
+              rx="13.2"
+              ry="2.9"
+              transform="rotate(-25 13.25 8.4)"
+              stroke="#000"
+              stroke-width="0.9"
+              stroke-dasharray="28.2 28.2"
+            />
+            <ellipse
+              cx="13.25"
+              cy="8.4"
+              rx="13.2"
+              ry="2.9"
+              transform="rotate(-25 13.25 8.4)"
+              stroke="currentColor"
+              stroke-width="1.25"
+              stroke-dasharray="28.2 28.2"
+            />
+          </svg>
+          <span>Orbit</span>
+        </a>
+        <nav class="links" aria-label="Primary">
+          <a href="#about">About</a><a href="#features">Features</a
+          ><a href="#pricing">Pricing</a><a href="#contact">Contact</a
+          ><a href="#blog">Blog</a>
+        </nav>
+        <div class="actions">
+          <a class="btn ghost" href="#topic">Try for free</a>
+          <a class="btn solid" href="#topic">Get a demo</a>
+        </div>
+      </header>
+
+      <div class="screen">
+        <main class="hero">
+          <a class="pill" href="#new"
+            ><span class="chip">New</span
+            ><span class="pill-label">Writer + reviewer loop</span>
+            <svg viewBox="0 0 9.5 8" fill="none" aria-hidden="true">
+              <path
+                d="M0.7 4H8.8M5.6 0.75 8.85 4 5.6 7.25"
+                stroke="currentColor"
+                stroke-width="1.35"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </a>
+          <h1>
+            <span class="ln"><span class="ln-i">Write it once</span></span
+            ><span class="ln"><span class="ln-i">Post it right</span></span>
+          </h1>
+          <p class="sub">
+            A writer drafts, a strict reviewer critiques, and the loop repeats
+            until your LinkedIn post is ready.
+          </p>
+          <form class="cta" id="form">
+            <label class="sr" for="topic">Topic</label>
+            <input
+              id="topic"
+              name="topic"
+              type="text"
+              placeholder="Topic, e.g. AI agents in 2026"
+              autocomplete="off"
+              required
+            />
+            <button class="btn solid" id="go" type="submit">Generate</button>
+          </form>
+          <p class="status" id="status" role="status"></p>
+        </main>
+      </div>
+    </div>
+
+    <div
+      class="result"
+      id="result"
+      data-open="false"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="rmeta"
+    >
+      <div class="sheet">
+        <p class="meta" id="rmeta"></p>
+        <p class="draft" id="draft"></p>
+        <div class="rbtns">
+          <button class="btn solid" id="copy" type="button">Copy post</button>
+          <button class="btn ghost" id="close" type="button">Close</button>
+        </div>
+        <div id="history"></div>
+      </div>
+    </div>
+    <script src="/static/script.js"></script>
+  </body>
+</html>
